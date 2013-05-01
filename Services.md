@@ -1,18 +1,28 @@
 # Services
 
 Services are what GetIt is all about. Services help patron's get the identified resource.
-From the [Umlaut page](/team-umlaut/umlaut/wiki/What-is-Umlaut-anyway%3F#aggregator)
-> One of the most important services ... is full text availability. Other services can include:
->
-> - ILL
-> - local print/physical document delivery
-> - location/availability information for physical copies in the library
-> - 'search inside' the item, even if no full text available
-> - Metadata about the item of interest ('cited by', similar items, abstract, cover image, etc)
+We have services for getting full text and physical copies, getting cover images, enhancing metadata, getting tables of contents,
+linking to other articles that have cited this work, linking to document delivery options and a slew of other covered below.
+Learn more about services on the [Umlaut page](/team-umlaut/umlaut/wiki/What-is-Umlaut-anyway%3F#aggregator).
 
 ## Which services will show up?
+We display services on the principle that we want to give the user all of their options given their context at the time of the request.
+All requests get the [default services](#default-services).
+Which other services are in play for a given request depends on IP, user and URL.  
+For example if a request from an HSL user who hasn't logged in comes from the HSL IPs, 
+the services in play are 
+
+  - the [HSL services](#nyu-health-sciences-libraries-only-services) (from IP) and
+  - the [default services](#default-services), 
+
+but if the same HSL user is at the Bobst Library (NYU IPs) and logs in, the institutions in play would be
+
+  - the [HSL services](#nyu-health-sciences-libraries-only-services), 
+  - the [NYU services](#nyu-including-nyu-abu-dhabi-only-services) (from the IP) and 
+  - the [default services](#default-services).
 
 ## Enabled Services
+Below is a complete list of currently enabled services for all institutions.
 
 ### Default Services
 By [default](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L15) we've enabled several services to display before the page renders:
