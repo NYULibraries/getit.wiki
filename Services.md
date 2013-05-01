@@ -13,6 +13,8 @@ From the [Umlaut page](/team-umlaut/umlaut/wiki/What-is-Umlaut-anyway%3F#aggrega
 ## Which services will show up?
 
 ## Enabled Services
+
+### Default Services
 By [default](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L15) we've enabled several services to display before the page renders:
 
   - [Primo](/team-umlaut/umlaut-primo/blob/master/lib/umlaut_primo/primo_service.rb): 
@@ -47,8 +49,81 @@ and several services to display [after the page renders](/NYULibraries/getit/blo
   - [ISBN Database](/team-umlaut/umlaut/blob/master/app/service_adaptors/isbn_db.rb):
     include a link to price information on [ISBNdb.com](http://isbndb.com/)
   - [Internet Archive](/team-umlaut/umlaut/blob/master/app/service_adaptors/internet_archive.rb):
-    include full text links, audio links and highlighted links based on a title/author search in [the Internet Archive](http://archive.org/)
-  - [Worldcat](/team-umlaut/umlaut/blob/master/app/service_adaptors/worldcat.rb):
+    includes full text links, audio links and highlighted links based on a title/author search in [the Internet Archive](http://archive.org/)
+  - [WorldCat](/team-umlaut/umlaut/blob/master/app/service_adaptors/worldcat.rb):
+    includes highlighted link to resource in WorldCat 
+  - [WorldCat Identities](/team-umlaut/umlaut/blob/master/app/service_adaptors/worldcat_identities.rb):
+    includes highlighted links to WorldCat identities
+
+### NYU (including NYU Abu Dhabi) Only Services
+We have configured some [services only for NYU](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L267).
+The services that run before the page loads are:
+
+  - [NYU's SFX](/team-umlaut/umlaut/blob/master/app/service_adaptors/sfx.rb):
+    the first service to run and includes full text links, highlighted links for DOI, 
+    abstracts and tables of contents
+  - [NYU's RefWorks Export](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
+    includes link to send the citation to RefWorks via the 
+    [NYU Libraries' citations exporting webservice](https://github.com/NYULibraries/ex_cite)
+  - [NYU's EndNoteWeb Export](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
+    includes link to send the citation to EndNoteWeb via the 
+    [NYU Libraries' citations exporting webservice](https://github.com/NYULibraries/ex_cite)
+  - [NYU's EasyBib Export](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
+    includes link to send the citation to EasyBib via the 
+    [NYU Libraries' citations exporting webservice](https://github.com/NYULibraries/ex_cite)
+  - [NYU's RIS Download](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
+    includes link to download the citation as RIS via the 
+    [NYU Libraries' citations exporting webservice](https://github.com/NYULibraries/ex_cite)
+  - [NYU's BibTex Download](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
+    includes link to download the citation as BibTex via the 
+    [NYU Libraries' citations exporting webservice](https://github.com/NYULibraries/ex_cite)
+
+The services that display after the page loads are:
+
+  - [NYU's ILLiad Export](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
+    includes link to request this item via ILL, doesn't displays if there are holdings or full text links
+  - [Ulrichs Link](/team-umlaut/umlaut/blob/master/app/service_adaptors/ulrichs_link.rb):
+    includes a highlighted_link to the Ulrich's periodical directory
+  - [Scopus Citations](/team-umlaut/umlaut/blob/master/app/service_adaptors/scopus.rb):
+    includes citation links, "similar articles" links, "more by these authors" links and abstracts from scopus.
+
+### Cooper Union Only Services
+We have configured some [services only for CU](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L396).
+The services that are run before the page loads are:
+
+  - [Cooper Union's SFX](/team-umlaut/umlaut/blob/master/app/service_adaptors/sfx.rb)
+    the first service to run and includes full text links, highlighted links for DOI, 
+    abstracts and tables of contents
+
+The services that display after the page loads are:
+
+  - [Scopus Citations](/team-umlaut/umlaut/blob/master/app/service_adaptors/scopus.rb):
+    includes citation links, "similar articles" links, "more by these authors" links and abstracts from scopus.
+
+### New School Only Services
+We have configured some [services only for NS](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L442).
+The services that are run before the page loads are:
+
+  - [New School's SFX](/team-umlaut/umlaut/blob/master/app/service_adaptors/sfx.rb)
+    the first service to run and includes full text links, highlighted links for DOI, 
+    abstracts and tables of contents
+  - [GetIt @ NYU](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
+    includes link to NYU's GetIt services
+
+The services that display after the page loads are:
+
+  - [Ulrichs Link](/team-umlaut/umlaut/blob/master/app/service_adaptors/ulrichs_link.rb):
+    includes a highlighted_link to the Ulrich's periodical directory
+  - [New School's bX](/team-umlaut/umlaut/blob/master/app/service_adaptors/bx.rb):
+    includes links to "similar" articles as determined by bX.
+
+### NYU Health Sciences Libraries Only Services
+We have configured some [services only for HSL](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L508).
+The services that are run before the page loads are:
+
+  - [NYU Health Sciences Libraries's SFX](/team-umlaut/umlaut/blob/master/app/service_adaptors/sfx.rb)
+    the first service to run and includes full text links, highlighted links for DOI, 
+    abstracts and tables of contents
 
 ## Service Types
 Service types are broad categories of services, including fulltext, local holdings, document delivery and help.
