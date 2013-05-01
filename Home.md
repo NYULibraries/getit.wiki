@@ -1,8 +1,9 @@
 # GetIt
 
 ## What is GetIt?
-GetIt is our name for the app that leverages the Umlaut engine gem (among other things).  
+GetIt is the NYU Libraries name for the app that leverages the [Umlaut](/team-umlaut/umlaut) engine gem (among other things).  
 GetIt doesn't equal Umlaut but they are very closely related. 
+
 Please note, that GetIt is not GetItNow. 
 GetItNow is some other tool that I know nothing about :)
 
