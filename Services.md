@@ -132,8 +132,10 @@ Umlaut comes with a number of [service types](/team-umlaut/umlaut/blob/master/db
 At NYU, we added an [additional one](/NYULibraries/getit/blob/master/config/umlaut_service_type_values.yml).
 
 ## Service Logic
+Below is pseudo code for seeing what the service specified does. It is not comprehensive but is included to provide an overview
+of what the specified service does (and doesn't do). For the full logic, please look at the actual code.
 
-### SFX
+### [SFX](/team-umlaut/umlaut/blob/master/app/service_adaptors/sfx.rb)
     Set SFX URL = OpenURL
     Add URL params for SFX:
       SFX URL += sfx.response_type=multi_obj_xml # API param
@@ -158,7 +160,7 @@ At NYU, we added an [additional one](/NYULibraries/getit/blob/master/config/umla
       Add related objects as See Also links
       For journals only, enhance Umlaut OpenURL based on SFX Context Object Attributes.  Enhancements are available to subsequent services.
 
-### Primo
+### [Primo](/team-umlaut/umlaut-primo/blob/master/lib/umlaut_primo/primo_service.rb)
     Search Primo web service based on:
       Primo ID
       issn or isbn
@@ -184,7 +186,7 @@ At NYU, we added an [additional one](/NYULibraries/getit/blob/master/config/umla
           SFX controls the URL if the hostname is in a nightly load from SFX
       Get TOCs
 
-### Primo Source (Aleph) - happens after page has rendered
+### [Primo Source](/team-umlaut/umlaut-primo/blob/master/lib/umlaut_primo/primo_source.rb) (Aleph) - happens after page has rendered
     For Primo Sources from NYU01 (handles dedupmgr from Primo):
       If journal:
         Get coverage from Aleph bib (via call to Aleph API)
