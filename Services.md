@@ -1,2 +1,124 @@
 # Services
-Services are what GetIt is all about. More soon...
+
+Services are what GetIt is all about. Services help patron's get the identified resource.
+From the [Umlaut page](/team-umlaut/umlaut/wiki/What-is-Umlaut-anyway%3F#aggregator)
+> One of the most important services ... is full text availability. Other services can include:
+>
+> - ILL
+> - local print/physical document delivery
+> - location/availability information for physical copies in the library
+> - 'search inside' the item, even if no full text available
+> - Metadata about the item of interest ('cited by', similar items, abstract, cover image, etc)
+
+## Which services will show up?
+
+## Enabled Services
+By [default](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L15) we've enabled several services to display before the page renders:
+
+  - [Primo](/team-umlaut/umlaut-primo/blob/master/lib/umlaut_primo/primo_service.rb): 
+    includes full text links, table of contents and enhanced metadata for the resource
+  - [Amazon 1](/team-umlaut/umlaut/blob/master/app/service_adaptors/amazon.rb): 
+    includes enhanced metadata and cover images
+  - [NYU's Wayfinder](/NYULibraries/getit/blob/master/lib/service_adaptors/wayfinder.rb): 
+    provides a link back to the source of the OpenURL for select sources
+
+and several services to display [after the page renders](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L84):
+
+  - [Primo/Aleph](/team-umlaut/umlaut-primo/blob/master/lib/umlaut_primo/primo_source.rb): 
+    includes holdings with Aleph availability info
+  - [Amazon 2](/team-umlaut/umlaut/blob/master/app/service_adaptors/amazon.rb): 
+    includes abstracts, highlighted links, search inside and excerpts
+  - [CoverThing](/team-umlaut/umlaut/blob/master/app/service_adaptors/cover_thing.rb): includes cover images
+  - [Elsevier Covers](/team-umlaut/umlaut/blob/master/app/service_adaptors/elsevier_cover.rb): includes cover images
+  - [Ulrichs Covers](/team-umlaut/umlaut/blob/master/app/service_adaptors/ulrichs_cover.rb):
+    includes cover images
+  - [Google Book Search](/team-umlaut/umlaut/blob/master/app/service_adaptors/google_book_search.rb): 
+    includes full text links, cover images, highlighted links, search inside and excerpts
+  - [Web of Knowledge Citations](/team-umlaut/umlaut/blob/master/app/service_adaptors/isi.rb): 
+    includes citations from Web fo Knowledge
+  - [Journal Citation Reports](/team-umlaut/umlaut/blob/master/app/service_adaptors/jcr.rb): 
+    includes highlighted link to impact report for journal title
+  - [Email Exporting](/team-umlaut/umlaut/blob/master/app/service_adaptors/email_export.rb):
+    includes a link to send the citation to email
+  - [Txt Holding Exporting](/team-umlaut/umlaut/blob/master/app/service_adaptors/txt_holding_export.rb):
+    includes a link to send the selected holding to a mobile phone
+  - [HathiTrust](/team-umlaut/umlaut/blob/master/app/service_adaptors/hathi_trust.rb):
+    includes full text links, highlighted links, search inside and excerpts
+  - [ISBN Database](/team-umlaut/umlaut/blob/master/app/service_adaptors/isbn_db.rb):
+    include a link to price information on [ISBNdb.com](http://isbndb.com/)
+  - [Internet Archive](/team-umlaut/umlaut/blob/master/app/service_adaptors/internet_archive.rb):
+    include full text links, audio links and highlighted links based on a title/author search in [the Internet Archive](http://archive.org/)
+  - [Worldcat](/team-umlaut/umlaut/blob/master/app/service_adaptors/worldcat.rb):
+
+## Order of Services
+
+## Service Types
+Service types are broad categories of services, including fulltext, local holdings, document delivery and help.
+GetIt organizes service links and information in logical groups based on the service types.
+Umlaut comes with a number of [service types](/team-umlaut/umlaut/blob/master/db/orig_fixed_data/service_type_values.yml).
+At NYU, we added an [additional one](/NYULibraries/getit/blob/master/config/umlaut_service_type_values.yml).
+
+## Service Logic
+
+### SFX
+    Set SFX URL = OpenURL
+    Add URL params for SFX:
+      SFX URL += sfx.response_type=multi_obj_xml # API param
+      if no date and no year and no (pmid or doi):
+        SFX URL += sfx.ignore_date_threshold=1
+        SFX URL += sfx.show_availability=1
+      if doi:
+        SFX URL += sfx.doi_url=http://dx.doi.org
+    Call SFX API based on SFX URL
+    Parse response:
+      # These are the basics
+      Grab SFX Context Objects
+      Loop through SFX Context Objects:
+        Grab SFX Targets for SFX Context Object
+        Loop through SFX Targets:
+          Determine Umlaut category (fulltext, document_delivery, etc) based on SFX Target service type mappings.  If we're not interested in that service type, go to the next SFX Target
+          Add Umlaut service:
+            Display text from SFX Target public name
+            URL from SFX Target URL
+            Coverage information from threshold coverage statement and embargo statement
+            Source from SFX Target displayer
+      Add related objects as See Also links
+      For journals only, enhance Umlaut OpenURL based on SFX Context Object Attributes.  Enhancements are available to subsequent services.
+
+### Primo
+    Search Primo web service based on:
+      Primo ID
+      issn or isbn
+      title, author AND genre
+    Parse web service response:
+      Enhance Umlaut OpenURL from PNX addata section.  Enhancements are available to subsequent services:
+        :jtitle => { :overwrite => false },
+        :btitle => { :overwrite => true }, :aulast => { :overwrite => true },
+        :aufirst => { :overwrite => true }, :aucorp => { :overwrite => true }, 
+        :au => { :overwrite => true }, :pub => { :overwrite => true },
+        :place => { :value => :cop, :overwrite => false },
+        # Prefer SFX journal titles to Primo journal titles
+        :title => { :value => :jtitle, :overwrite => false},
+        :title => { :value => :btitle, :overwrite => true},
+        # Primo lccn and oclcid are spotty in Primo, so don't overwrite
+        :lccn => { :overwrite => false }, :oclcnum => { :value => :oclcid, :overwrite => false}
+      Get holdings and store for later processing via Aleph:
+        Skip web resources
+      Get electronic resources:
+        Skip if no URL
+        Skip if there is a duplicate URL already seen from Primo
+        Skip if genre not book, there are other fulltext links in Umlaut and SFX controls URL:
+          SFX controls the URL if the hostname is in a nightly load from SFX
+      Get TOCs
+
+### Primo Source (Aleph) - happens after page has rendered
+    For Primo Sources from NYU01 (handles dedupmgr from Primo):
+      If journal:
+        Get coverage from Aleph bib (via call to Aleph API)
+        Get coverage from Aleph holdings (via call to Aleph API)
+      If not journal:
+        Expand Aleph items (via call to Aleph API):
+          If items less than 10:
+            Parse Aleph items for statuses, requestability, etc.
+            One Primo Source becomeS many, since Aleph->Primo is stupid
+      Dedup to handle Aleph->Primo's stupidity
