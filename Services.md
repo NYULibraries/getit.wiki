@@ -50,8 +50,6 @@ and several services to display [after the page renders](/NYULibraries/getit/blo
     include full text links, audio links and highlighted links based on a title/author search in [the Internet Archive](http://archive.org/)
   - [Worldcat](/team-umlaut/umlaut/blob/master/app/service_adaptors/worldcat.rb):
 
-## Order of Services
-
 ## Service Types
 Service types are broad categories of services, including fulltext, local holdings, document delivery and help.
 GetIt organizes service links and information in logical groups based on the service types.
