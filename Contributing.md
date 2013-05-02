@@ -14,7 +14,7 @@ We encourage the following for getting enhancements/fixed incorporated into GetI
 Please make sure you have tests to accompany your code changes.
 A pull request with just a failing test is lovely.  
 A pull request with just code changes and no tests is whatever the opposite of lovely is.
-Tests are in [tests](/NYULibraries/getit/blob/master/test)
+Tests are in [`test`](/NYULibraries/getit/blob/master/test)
 For testing framework, we use the [default Rails mechanisms](http://guides.rubyonrails.org/testing.html).
 For deterministic HTTP testing we use [VCR](/vcr/vcr).
 
@@ -30,8 +30,8 @@ There are many different parts to GetIt, which means plenty of opportunities to 
 The main components are detailed below.
 
 ### UI
-This being a rails application, UI components are in [views](/NYULibraries/getit/blob/master/app/views) 
-and [assets](/NYULibraries/getit/blob/master/app/assets).  At the NYU Division of Libraries we have a 
+This being a rails application, UI components are in [`app/views`](/NYULibraries/getit/blob/master/app/views) 
+and [`app/assets`](/NYULibraries/getit/blob/master/app/assets).  At the NYU Division of Libraries we have a 
 [shared set of layouts and assets](/NYULibraries/nyulibraries_assets) that we leverage across applications so 
 you may want to start there.
 
@@ -43,7 +43,7 @@ The first stop in local service development is [Umlaut's wiki](/team-umlaut/umla
 Then if your service is Primo related checkout [Umlaut Primo](/team-umlaut/umlaut-primo).
 
 If you still want to write a local service adaptor, we put ours services in 
-[lib/service_adaptors](/NYULibraries/getit/blob/master/lib/service_adaptors).
+[`lib/service_adaptors`](/NYULibraries/getit/blob/master/lib/service_adaptors).
 
 ### Holding Requests
 We have a custom [controller](/NYULibraries/getit/blob/master/app/controllers/holding_requests_controller.rb) 
