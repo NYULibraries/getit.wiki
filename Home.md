@@ -20,3 +20,6 @@ Checkout our [Services](wiki/Services) wiki page for more information on GetIt s
 
 ## Are you actively developing GetIt?
 Heck yeah! For more, check out our [Roadmap](wiki/Roadmap) wiki page.
+
+## Any other GetIt environments?
+Check out our [Environments](wiki/Environments).
