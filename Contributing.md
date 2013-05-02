@@ -40,7 +40,8 @@ our UI.
 
 ### Resolutions Services
 The first stop in local service development is [Umlaut's wiki](/team-umlaut/umlaut/wiki/Writing-a-service-plugin).
-Then if your service is Primo related checkout [Umlaut Primo](/team-umlaut/umlaut-primo).
+Then, if your service is Primo related, checkout [Umlaut Primo](/team-umlaut/umlaut-primo).
+Then, you should probably checkout what [we currently have](wiki/Services).
 
 If you still want to write a local service adaptor, we put ours services in 
 [`lib/service_adaptors`](/NYULibraries/getit/blob/master/lib/service_adaptors).
