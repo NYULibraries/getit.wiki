@@ -8,17 +8,17 @@ Learn more about services on the [Umlaut page](/team-umlaut/umlaut/wiki/What-is-
 ## Which services will show up?
 We display services on the principle that we want to give the user all of their options given their context at the time of the request.
 All requests get the [default services](Services#default-services).
-Which other services are in play for a given request depends on IP, user and URL.  
-For example if a request from an HSL user who hasn't logged in comes from the HSL IPs, 
-the services in play are 
+Which other services are in play for a given request depends on IP, logged in user and URL.
+For example if a request from an HSL user who hasn't logged in comes from the HSL IPs,
+the services in play are
 
   - the [HSL services](Services#nyu-health-sciences-libraries-only-services) (from IP) and
-  - the [default services](Services#default-services), 
+  - the [default services](Services#default-services),
 
 but if the same HSL user is at the Bobst Library (NYU IPs) and logs in, the institutions in play would be
 
-  - the [HSL services](Services#nyu-health-sciences-libraries-only-services), 
-  - the [NYU services](Services#nyu-including-nyu-abu-dhabi-only-services) (from the IP) and 
+  - the [HSL services](Services#nyu-health-sciences-libraries-only-services),
+  - the [NYU services](Services#nyu-including-nyu-abu-dhabi-only-services) (from the IP) and
   - the [default services](Services#default-services).
 
 ## Enabled Services
@@ -27,28 +27,28 @@ Below is a complete list of currently enabled services for all institutions.
 ### Default Services
 By [default](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L15) we've enabled several services to display before the page renders:
 
-  - [Primo](/team-umlaut/umlaut-primo/blob/master/lib/umlaut_primo/primo_service.rb): 
+  - [Primo](/team-umlaut/umlaut-primo/blob/master/lib/umlaut_primo/primo_service.rb):
     includes full text links, table of contents and enhanced metadata for the resource
-  - [Amazon 1](/team-umlaut/umlaut/blob/master/app/service_adaptors/amazon.rb): 
+  - [Amazon 1](/team-umlaut/umlaut/blob/master/app/service_adaptors/amazon.rb):
     includes enhanced metadata and cover images
-  - [NYU's Wayfinder](/NYULibraries/getit/blob/master/lib/service_adaptors/wayfinder.rb): 
+  - [NYU's Wayfinder](/NYULibraries/getit/blob/master/lib/service_adaptors/wayfinder.rb):
     provides a link back to the source of the OpenURL for select sources
 
 and several services to display [after the page renders](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L84):
 
-  - [Primo/Aleph](/team-umlaut/umlaut-primo/blob/master/lib/umlaut_primo/primo_source.rb): 
+  - [Primo/Aleph](/team-umlaut/umlaut-primo/blob/master/lib/umlaut_primo/primo_source.rb):
     includes holdings with Aleph availability info
-  - [Amazon 2](/team-umlaut/umlaut/blob/master/app/service_adaptors/amazon.rb): 
+  - [Amazon 2](/team-umlaut/umlaut/blob/master/app/service_adaptors/amazon.rb):
     includes abstracts, highlighted links, search inside and excerpts
   - [CoverThing](/team-umlaut/umlaut/blob/master/app/service_adaptors/cover_thing.rb): includes cover images
   - [Elsevier Covers](/team-umlaut/umlaut/blob/master/app/service_adaptors/elsevier_cover.rb): includes cover images
   - [Ulrichs Covers](/team-umlaut/umlaut/blob/master/app/service_adaptors/ulrichs_cover.rb):
     includes cover images
-  - [Google Book Search](/team-umlaut/umlaut/blob/master/app/service_adaptors/google_book_search.rb): 
+  - [Google Book Search](/team-umlaut/umlaut/blob/master/app/service_adaptors/google_book_search.rb):
     includes full text links, cover images, highlighted links, search inside and excerpts
-  - [Web of Knowledge Citations](/team-umlaut/umlaut/blob/master/app/service_adaptors/isi.rb): 
+  - [Web of Knowledge Citations](/team-umlaut/umlaut/blob/master/app/service_adaptors/isi.rb):
     includes citations from Web fo Knowledge
-  - [Journal Citation Reports](/team-umlaut/umlaut/blob/master/app/service_adaptors/jcr.rb): 
+  - [Journal Citation Reports](/team-umlaut/umlaut/blob/master/app/service_adaptors/jcr.rb):
     includes highlighted link to impact report for journal title
   - [Email Exporting](/team-umlaut/umlaut/blob/master/app/service_adaptors/email_export.rb):
     includes a link to send the citation to email
@@ -61,7 +61,7 @@ and several services to display [after the page renders](/NYULibraries/getit/blo
   - [Internet Archive](/team-umlaut/umlaut/blob/master/app/service_adaptors/internet_archive.rb):
     includes full text links, audio links and highlighted links based on a title/author search in [the Internet Archive](http://archive.org/)
   - [WorldCat](/team-umlaut/umlaut/blob/master/app/service_adaptors/worldcat.rb):
-    includes highlighted link to resource in WorldCat 
+    includes highlighted link to resource in WorldCat
   - [WorldCat Identities](/team-umlaut/umlaut/blob/master/app/service_adaptors/worldcat_identities.rb):
     includes highlighted links to WorldCat identities
 
@@ -70,22 +70,22 @@ We have configured some [services only for NYU](/NYULibraries/getit/blob/master/
 The services that run before the page loads are:
 
   - [NYU's SFX](/team-umlaut/umlaut/blob/master/app/service_adaptors/sfx.rb):
-    the first service to run and includes full text links, highlighted links for DOI, 
+    the first service to run and includes full text links, highlighted links for DOI,
     abstracts and tables of contents
   - [NYU's RefWorks Export](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
-    includes link to send the citation to RefWorks via the 
+    includes link to send the citation to RefWorks via the
     [NYU Libraries' citations exporting webservice](https://github.com/NYULibraries/ex_cite)
   - [NYU's EndNoteWeb Export](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
-    includes link to send the citation to EndNoteWeb via the 
+    includes link to send the citation to EndNoteWeb via the
     [NYU Libraries' citations exporting webservice](https://github.com/NYULibraries/ex_cite)
   - [NYU's EasyBib Export](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
-    includes link to send the citation to EasyBib via the 
+    includes link to send the citation to EasyBib via the
     [NYU Libraries' citations exporting webservice](https://github.com/NYULibraries/ex_cite)
   - [NYU's RIS Download](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
-    includes link to download the citation as RIS via the 
+    includes link to download the citation as RIS via the
     [NYU Libraries' citations exporting webservice](https://github.com/NYULibraries/ex_cite)
   - [NYU's BibTex Download](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
-    includes link to download the citation as BibTex via the 
+    includes link to download the citation as BibTex via the
     [NYU Libraries' citations exporting webservice](https://github.com/NYULibraries/ex_cite)
 
 The services that display after the page loads are:
@@ -102,7 +102,7 @@ We have configured some [services only for CU](/NYULibraries/getit/blob/master/c
 The services that are run before the page loads are:
 
   - [Cooper Union's SFX](/team-umlaut/umlaut/blob/master/app/service_adaptors/sfx.rb)
-    the first service to run and includes full text links, highlighted links for DOI, 
+    the first service to run and includes full text links, highlighted links for DOI,
     abstracts and tables of contents
 
 The services that display after the page loads are:
@@ -115,7 +115,7 @@ We have configured some [services only for NS](/NYULibraries/getit/blob/master/c
 The services that are run before the page loads are:
 
   - [New School's SFX](/team-umlaut/umlaut/blob/master/app/service_adaptors/sfx.rb)
-    the first service to run and includes full text links, highlighted links for DOI, 
+    the first service to run and includes full text links, highlighted links for DOI,
     abstracts and tables of contents
   - [GetIt @ NYU](/NYULibraries/getit/blob/master/lib/service_adaptors/open_url_service.rb):
     includes link to NYU's GetIt services
@@ -132,7 +132,7 @@ We have configured some [services only for HSL](/NYULibraries/getit/blob/master/
 The services that are run before the page loads are:
 
   - [NYU Health Sciences Libraries's SFX](/team-umlaut/umlaut/blob/master/app/service_adaptors/sfx.rb)
-    the first service to run and includes full text links, highlighted links for DOI, 
+    the first service to run and includes full text links, highlighted links for DOI,
     abstracts and tables of contents
 
 ## Service Types
@@ -179,7 +179,7 @@ of what the specified service does (and doesn't do). For the full logic, please 
       Enhance Umlaut OpenURL from PNX addata section.  Enhancements are available to subsequent services:
         :jtitle => { :overwrite => false },
         :btitle => { :overwrite => true }, :aulast => { :overwrite => true },
-        :aufirst => { :overwrite => true }, :aucorp => { :overwrite => true }, 
+        :aufirst => { :overwrite => true }, :aucorp => { :overwrite => true },
         :au => { :overwrite => true }, :pub => { :overwrite => true },
         :place => { :value => :cop, :overwrite => false },
         # Prefer SFX journal titles to Primo journal titles
