@@ -22,7 +22,7 @@ including [configuration](/NYULibraries/exlibris-nyu/tree/master/config).
 Additional dependencies are in the [Gemfile](/NYULibraries/getit/blob/master/Gemfile).
 
 ## [Production Environment](https://getit.library.nyu.edu)
-Production environment :smiley_cat
+Production environment :)
 
 Points to the [master branch of GetIt](/NYULibraries/getit/blob/master), including the
 [Umlaut services configuration](/NYULibraries/getit/blob/master/config/umlaut_services.yml)
