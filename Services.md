@@ -15,20 +15,20 @@ For an example lets take an NYU Health Sciences student.
 If the student hasn't logged in, but is at the Health Science Library
 (and hence, in the HSL IP range), the services in play are
 
-  - the [HSL services](Services#nyu-health-sciences-libraries-only-services) (from IP) and
-  - the [default services](Services#default-services),
+  - [HSL services](Services#nyu-health-sciences-libraries-only-services) (from IP) and
+  - [default services](Services#default-services),
 
 but if the same Health Sciences student is at the Bobst Library (NYU IPs) and logs in, the services in play would be
 
-  - the [HSL services](Services#nyu-health-sciences-libraries-only-services) (from user status),
-  - the [NYU services](Services#nyu-including-nyu-abu-dhabi-only-services) (from the IP) and
-  - the [default services](Services#default-services).
+  - [HSL services](Services#nyu-health-sciences-libraries-only-services) (from user status),
+  - [NYU services](Services#nyu-including-nyu-abu-dhabi-only-services) (from the IP) and
+  - [default services](Services#default-services).
 
 Finally, if the student was off campus, not logged in, and routed to GetIt from the HSL BobCat skin (with an HSL URL), 
 the services in play would be
 
-  - the [HSL services](Services#nyu-health-sciences-libraries-only-services) (from URL) and
-  - the [default services](Services#default-services),
+  - [HSL services](Services#nyu-health-sciences-libraries-only-services) (from URL) and
+  - [default services](Services#default-services),
 
 
 ## Enabled Services
