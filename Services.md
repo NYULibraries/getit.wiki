@@ -7,19 +7,29 @@ Learn more about services on the [Umlaut page](/team-umlaut/umlaut/wiki/What-is-
 
 ## Which services will show up?
 We display services on the principle that we want to give the user all of their options given their context at the time of the request.
+
 All requests get the [default services](Services#default-services).
-Which other services are in play for a given request depends on IP, logged in user and URL.
-For example if a request from an HSL user who hasn't logged in comes from the HSL IPs,
-the services in play are
+Which additional services are in play for a given request depends on a combination of IP, user status (if logged in) and URL.
+
+For an example lets take an NYU Health Sciences student. 
+If the student hasn't logged in, but is at the Health Science Library
+(and hence, in the HSL IP range), the services in play are
 
   - the [HSL services](Services#nyu-health-sciences-libraries-only-services) (from IP) and
   - the [default services](Services#default-services),
 
-but if the same HSL user is at the Bobst Library (NYU IPs) and logs in, the institutions in play would be
+but if the same Health Sciences student is at the Bobst Library (NYU IPs) and logs in, the services in play would be
 
-  - the [HSL services](Services#nyu-health-sciences-libraries-only-services),
+  - the [HSL services](Services#nyu-health-sciences-libraries-only-services) (from user status),
   - the [NYU services](Services#nyu-including-nyu-abu-dhabi-only-services) (from the IP) and
   - the [default services](Services#default-services).
+
+Finally, if the student was off campus, not logged in, and routed to GetIt from the HSL BobCat skin (with an HSL URL), 
+the services in play would be
+
+  - the [HSL services](Services#nyu-health-sciences-libraries-only-services) (from URL) and
+  - the [default services](Services#default-services),
+
 
 ## Enabled Services
 Below is a complete list of currently enabled services for all institutions.
