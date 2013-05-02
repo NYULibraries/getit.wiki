@@ -14,7 +14,7 @@ We encourage the following for getting enhancements/fixed incorporated into GetI
 Please make sure you have tests to accompany your code changes.
 A pull request with just a failing test is lovely.  
 A pull request with just code changes and no tests is whatever the opposite of lovely is.
-Tests are in [`test`](/NYULibraries/getit/blob/master/test)
+Tests are in [`test`](/NYULibraries/getit/blob/master/test).
 For testing framework, we use the [default Rails mechanisms](http://guides.rubyonrails.org/testing.html).
 For deterministic HTTP testing we use [VCR](/vcr/vcr).
 
