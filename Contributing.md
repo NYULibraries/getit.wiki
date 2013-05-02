@@ -8,8 +8,8 @@ We encourage the following for getting enhancements/fixed incorporated into GetI
 
 ## Testing 
 [We](https://coveralls.io/r/NYULibraries/getit?branch=master)
-[love](https://coveralls.io/r/NYULibraries/exlibris-nyu?branch=master).
-[tests](https://coveralls.io/r/scotdalton/exlibris-aleph)
+[love](https://coveralls.io/r/NYULibraries/exlibris-nyu?branch=master)
+[tests](https://coveralls.io/r/scotdalton/exlibris-aleph).
 [Seriously](https://coveralls.io/r/scotdalton/exlibris-primo).
 Please make sure you have tests to accompany your code changes.
 A pull request with just a failing test is lovely.  
