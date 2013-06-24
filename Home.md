@@ -16,10 +16,10 @@ The main caveat about this is that OpenURL is a tricky beast so some resources t
 but our experience has been that these are the edge cases and the vast majority of resources successfully resolve.
 
 ## What are GetIt Services?
-Checkout our [Services](wiki/Services) wiki page for more information on GetIt services.
+Checkout our [Services](Services) wiki page for more information on GetIt services.
 
 ## Are you actively developing GetIt?
-Heck yeah! For more, check out our [Roadmap](wiki/Roadmap) wiki page.
+Heck yeah! For more, check out our [Roadmap](Roadmap) wiki page.
 
 ## Cool. Can I help?
-C'mon son! Of course you can. Check out our [Contributing](wiki/Contributing) wiki page.
+C'mon son! Of course you can. Check out our [Contributing](Contributing) wiki page.
