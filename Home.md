@@ -11,15 +11,15 @@ GetItNow is some other tool that I know nothing about :)
 GetIt provides a way to provide a single, aggregated view of what a patron's options are for getting the thing that they've discovered. 
 GetIt allows SFX do what it does best, manage licensed online resources, and lets Primo and Aleph do what they do best, 
 manage inventory (including circulation) for ILS-y type things and provide discovery.
-We also can add other useful [services](wiki/Services) to enhance the patron's delivery experience.
+We also can add other useful [services](/wiki/Services) to enhance the patron's delivery experience.
 The main caveat about this is that OpenURL is a tricky beast so some resources that are in SFX don't get hits and others are false hits,
 but our experience has been that these are the edge cases and the vast majority of resources successfully resolve.
 
 ## What are GetIt Services?
-Checkout our [Services](Services) wiki page for more information on GetIt services.
+Checkout our [Services](/wiki/Services) wiki page for more information on GetIt services.
 
 ## Are you actively developing GetIt?
-Heck yeah! For more, check out our [Roadmap](Roadmap) wiki page.
+Heck yeah! For more, check out our [Roadmap](/wiki/Roadmap) wiki page.
 
 ## Cool. Can I help?
-C'mon son! Of course you can. Check out our [Contributing](Contributing) wiki page.
+C'mon son! Of course you can. Check out our [Contributing](/wiki/Contributing) wiki page.
