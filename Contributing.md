@@ -19,7 +19,7 @@ For testing framework, we use the [default Rails mechanisms](http://guides.rubyo
 For deterministic HTTP testing we use [VCR](/vcr/vcr).
 
 ## Environments
-Check out the various [environments](wiki/Environments) available.
+Check out the various [environments](Environments) available.
 
 ## Jenkins
 We use Jenkins and capistrano to deploy our code, so once your pull request has been merged, the changes will be
