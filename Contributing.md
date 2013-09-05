@@ -1,4 +1,3 @@
-# Contributing to GetIt
 So you want to contribute code to GetIt? Awesome!
 We encourage the following for getting enhancements/fixed incorporated into GetIt.
 

@@ -1,5 +1,3 @@
-# Services
-
 Services are what GetIt is all about. Services help patron's get the identified resource.
 We have services for getting full text and physical copies, getting cover images, enhancing metadata, getting tables of contents,
 linking to other articles that have cited the work, linking to document delivery options and a slew of others covered below.

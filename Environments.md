@@ -1,4 +1,5 @@
-# GetIt Environments
+We have a few different environment that we use for GetIt.
+
 ## [Development Environment](https://dev.getit.library.nyu.edu)
 The development environment is for development work and development testing.
 
