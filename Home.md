@@ -1,5 +1,3 @@
-# GetIt
-
 ## What is GetIt?
 GetIt is the NYU Libraries name for the app that leverages the [Umlaut](/team-umlaut/umlaut) engine gem (among other things).  
 GetIt doesn't equal Umlaut but they are very closely related. 
@@ -16,10 +14,16 @@ The main caveat about this is that OpenURL is a tricky beast so some resources t
 but our experience has been that these are the edge cases and the vast majority of resources successfully resolve.
 
 ## What are GetIt Services?
-Checkout our [Services](wiki/Services) wiki page for more information on GetIt services.
+Checkout our [[Services]] wiki page for more information on GetIt services.
+
+## How does the GetIt search work?
+Checkout our [[Search]] wiki page for more information on GetIt search.
+
+## Scheduled Jobs? Scheduled Jobs!
+Checkout our [[Scheduled Jobs]] wiki page for more information on GetIt Scheduled Jobs.
 
 ## Are you actively developing GetIt?
-Heck yeah! For more, check out our [Roadmap](wiki/Roadmap) wiki page.
+Heck yeah! For more, check out our [[Roadmap]] wiki page.
 
 ## Cool. Can I help?
-C'mon son! Of course you can. Check out our [Contributing](wiki/Contributing) wiki page.
+C'mon son! Of course you can. Check out our [[Contributing]] wiki page.
