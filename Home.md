@@ -23,7 +23,7 @@ Checkout our [[Holding Requests]] wiki page for more information on GetIt holdin
 Checkout our [[Search]] wiki page for more information on GetIt search.
 
 ## Scheduled Jobs? Scheduled Jobs!
-Checkout our [[Scheduled Jobs]] wiki page for more information on GetIt Scheduled Jobs.
+Checkout our [[Scheduled Jobs]] wiki page for more information on GetIt scheduled jobs.
 
 ## Are you actively developing GetIt?
 Heck yeah! For more, check out our [[Roadmap]] wiki page.
