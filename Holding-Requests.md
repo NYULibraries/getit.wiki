@@ -15,7 +15,7 @@ The `Holding` model helps us wrangle the Aleph information and tells us
 things like if this holding is available, recallable, in processing, offsite, on order,
 available for ILL, checked out, "on shelf", requested and/or _request-able_. 
 These determinations are based on what we've gleaned about Aleph logic (scary, I know) and 
-based on the [latest](Scheduled-Jobs) Aleph tables for the given environment.
+based on the [latest](Scheduled-Jobs#aleph-refresh) Aleph tables for the given environment.
 
 ## Holding Request Authorizer
 With the `Holding` model telling us much of what we want to know regarding _request-ability_ of
