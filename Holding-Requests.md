@@ -6,11 +6,11 @@ options to show.
 
 ## Holdings
 In GetIt, holdings are stored as an Umlaut
-`[ServiceResponse](/team-umlaut/umlaut/wiki/Writing-a-service-plugin#adding-serviceresponses)`
+[`ServiceResponse`](/team-umlaut/umlaut/wiki/Writing-a-service-plugin#adding-serviceresponses)
 with particular Aleph information.
 In order to easily access the holding nature of the this particular service
 response, we [decorate](http://en.wikipedia.org/wiki/Decorator_pattern) the
-`ServiceResponse` via a `[Holding](/NYULibraries/getit/blob/master/app/models/holding.rb)`
+`ServiceResponse` via a [`Holding`](/NYULibraries/getit/blob/master/app/models/holding.rb)
 model. The `Holding` model helps us wrangle the Aleph information and tells us
 things like if this holding is available, recallable, in processing, offsite, on order,
 available for ILL, checked out, "on shelf", requested and/or _request-able_. These determinations
@@ -20,10 +20,10 @@ the [latest](wiki/Scheduled-Jobs) Aleph tables for the given environment.
 ## Holding Request Authorizer
 With the `Holding` model telling us much of what we want to know regarding _request-ability_ of
 the Aleph item, some users have more request ability than others, e.g. PhD students can page books
-that are "on shelf" whereas undergrads cannot. That's where the `HoldingRequestAuthorizer` comes in
-The `[HoldingRequestAutorizer](/NYULibraries/getit/blob/master/app/helpers/holding_request_authorizer.rb)`
-takes a holding and the current user and determines whether the user can place a request of and kind
-(including ILL) on the holding.
+that are "on shelf" whereas undergrads cannot. That's where the 
+[`HoldingRequestAuthorizer`](/NYULibraries/getit/blob/master/app/helpers/holding_request_authorizer.rb)
+comes in. The `HoldingRequestAuthorizer` takes a holding and the current user and 
+determines whether the user can place a request of and kind (including ILL) on the holding.
 
 This is determined by a series of checks:
 
