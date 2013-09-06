@@ -16,6 +16,9 @@ but our experience has been that these are the edge cases and the vast majority 
 ## What are GetIt Services?
 Checkout our [[Services]] wiki page for more information on GetIt services.
 
+## We've tricked out some request services for books and such.
+Checkout our [[Holding Requests]] wiki page for more information on GetIt services.
+
 ## How does the GetIt search work?
 Checkout our [[Search]] wiki page for more information on GetIt search.
 
