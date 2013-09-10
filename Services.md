@@ -182,7 +182,7 @@ of what the specified service does (and doesn't do). For the full logic, please 
     Search Primo web service based on:
       Primo ID
       issn or isbn
-      title, author AND genre
+      title, author AND genre (genre search is an "ANY" search with exact precision)
     Parse web service response:
       Enhance Umlaut OpenURL from PNX addata section.  Enhancements are available to subsequent services:
         :jtitle => { :overwrite => false },
