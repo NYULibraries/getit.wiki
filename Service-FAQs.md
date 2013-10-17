@@ -17,7 +17,7 @@ Often this is via some sort of standard number (e.g. ISBN, ISSN, OCLC number, LC
 Every now and then the external service has miscataloged the resource.
 The best course of action is to contact web services and find out where the image is coming from and let them know about it.
 
-## I got an electronic version/abstract/preview/search inside for the wrong record. What's the deal?
+## I got an electronic version/ abstract/ preview/ search inside for the wrong record. What's the deal?
 As mentioned [above](#getit-is-displaying-the-wrong-cover-image-is-it-even-looking),
 GetIt uses external (to NYU) systems to return relevant results. Sometimes they
 make mistakes when they catalog the record. To help them correct their mistakes,
