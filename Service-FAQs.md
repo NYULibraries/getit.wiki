@@ -15,7 +15,8 @@ Unfortunately GetIt can't see... [yet](http://en.wikipedia.org/wiki/Technologica
 What's happening here is that many of GetIt's services use external (to NYU) systems to return relevant results.
 Often this is via some sort of standard number (e.g. ISBN, ISSN, OCLC number, LCCN).
 Every now and then the external service has miscataloged the resource.
-The best course of action is to contact web services and find out where the image is coming from and let them know about it.
+The best course of action is to contact web services and find out where the image is coming from,
+and let the vendor know about it.
 
 ## I got an electronic version / abstract / preview / search inside for the wrong record. What's the deal?
 As mentioned [above](Service-FAQs#getit-is-displaying-the-wrong-cover-image-is-it-even-looking),
