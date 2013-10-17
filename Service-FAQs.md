@@ -32,5 +32,5 @@ GetIt can't get the availability of the item (and, by extension, can't display a
 since availability information is stored in Aleph and, well, Aleph is down.
 The "More Info" button _will_ show up and will take users to our general "Aleph is down" page.
 
-Some patrons' login information is also in Aleph, so those patrons won't be able to log in, but we try to address that at
+Some patrons' login information is also in Aleph, so those patrons won't be able to log in, but we address that at
 [the point of login](https://github.com/NYULibraries/pds-custom/blob/master/CHANGELOG.md#2013-10-25).
