@@ -1,7 +1,7 @@
 It's not you. [[Services]] are **awesome** but confusing.
 To help get a handle on what services do and where they occasionally go wrong here are some common questions with their answers.
 
-## GetIt gave me an electronic version from the Internet Archive, but it's the wrong match. Can you get rid of this false positive?
+## GetIt gave me an electronic version from the Internet Archive, but it's the wrong book. WTF?
 Unfortunately there is not much to do in this case.
 Results from the Internet Archive come from a title/author search.
 If the title and author are quite general (e.g. "Faith" and "Jacobs"), we get a false positive.
