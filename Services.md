@@ -152,7 +152,7 @@ At NYU, we added an [additional one](/NYULibraries/getit/blob/master/config/umla
 ### Order of Service Types
 In Umlaut, service types are displayed in
 [sections](https://github.com/team-umlaut/umlaut/wiki/Customizing#section-configuration).
-The order we have defined for our service types in GetIt is:
+The order we have defined for our service type sections in GetIt is:
 
 - main section
   - fulltext
