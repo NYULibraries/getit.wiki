@@ -149,6 +149,30 @@ GetIt organizes service links and information in logical groups based on the ser
 Umlaut comes with a number of [service types](/team-umlaut/umlaut/blob/master/db/orig_fixed_data/service_type_values.yml).
 At NYU, we added an [additional one](/NYULibraries/getit/blob/master/config/umlaut_service_type_values.yml).
 
+### Order of Service Types
+In Umlaut, service types are displayed in
+[sections](https://github.com/team-umlaut/umlaut/wiki/Customizing#section-configuration).
+The order we have defined for our service types in GetIt is:
+
+- main section
+  - fulltext
+  - search inside
+  - excerpts
+  - audio
+  - holding
+  - document delivery (ILL)
+  - table of contents
+  - abstract
+
+- sidebar
+  - wayfinder (Back to BobCat)
+  - help
+  - [coins](http://ocoins.info/)
+  - export citation
+  - highlighted link
+  - related items
+
+
 ## Service Logic
 Below is pseudo code for seeing what the service specified does. It is not comprehensive but is included to provide an overview
 of what the specified service does (and doesn't do). For the full logic, please look at the actual code.
