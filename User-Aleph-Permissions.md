@@ -26,6 +26,7 @@ If you need the permissions updated _stat_, see below.
 Unfortunately there is not yet an admin interface for refreshing a user's Aleph permissions.
 Please contact web services and they'll be happy to help.
 
+### Find and Update Permissions
 The following code is for web services staff:
 
     # Start up the rails console
