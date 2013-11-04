@@ -4,7 +4,7 @@ In most cases, GetIt needs the user's Aleph permissions in order to determine if
 ## Retrieving Aleph Permissions
 GetIt leverages Aleph's [`bor-auth`](https://github.com/scotdalton/exlibris-aleph/blob/master/lib/exlibris/aleph/xservice/bor_auth.rb)
 X-Service to retrieve the
-[user's permissions for a holding's ADM and sub-library](https://github.com/NYULibraries/getit/blob/master/app/helpers/holding_request_authorizer.rb#L88)
+[user's permissions for a holding's ADM and sub-library](https://github.com/NYULibraries/getit/blob/master/app/helpers/holding_request_authorizer.rb#L88).
 
 ## Borrower Status vs User Permissions
 GetIt leverages the user's borrower status to determine available pickup locations for a request,
