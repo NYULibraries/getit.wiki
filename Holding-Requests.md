@@ -33,15 +33,19 @@ This is determined by a series of checks:
     display the button, but send the user to log in before displaying the request
     modal window. This can result in the rare case that a user sees a request
     button before they log in, but no request button after they log in.
-3.  If the holding is "on shelf" and _request-able_, and the user has hold 
-    permission and hold "on shelf" permission, display the button and offer page and
+3.  If the holding is "on shelf" and _request-able_, and
+    [the user has hold permission and hold "on shelf" permission](User-Aleph-Permissions),
+    display the button and offer page and
     scan options in the modal window.
-4.  If the holding is recallable and _request-able_, and the user has hold
-    permissions, display the button and offer a recall option in the modal window.
-5.  If the holding is in processing and _request-able_, and the user has hold
-    permissions, display the button and offer a in processing option in the modal window.
-6.  If the holding is offsite and _request-able_, and the user has hold
-    permissions, display the button and offer offsite request and scan option
-    in the modal window.
-7.  If the holding is on order and _request-able_, and the user has hold
-    permissions, display the button and offer a on order option in the modal window.
+4.  If the holding is recallable and _request-able_, and
+    [the user has hold permissions](User-Aleph-Permissions),
+    display the button and offer a recall option in the modal window.
+5.  If the holding is in processing and _request-able_, and 
+    [the user has hold permissions](User-Aleph-Permissions),
+    display the button and offer a in processing option in the modal window.
+6.  If the holding is offsite and _request-able_, and 
+    [the user has hold permissions](User-Aleph-Permissions),
+    display the button and offer offsite request and scan option in the modal window.
+7.  If the holding is on order and _request-able_, and
+    [the user has hold permissions](User-Aleph-Permissions),
+    display the button and offer a on order option in the modal window.
