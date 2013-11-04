@@ -6,14 +6,18 @@ GetIt leverages Aleph's [`bor-auth`](https://github.com/scotdalton/exlibris-alep
 X-Service to retrieve the
 [user's permissions for a holding's ADM and sub-library](https://github.com/NYULibraries/getit/blob/master/app/helpers/holding_request_authorizer.rb#L88).
 
-## Borrower Status vs User Permissions
+## Troubleshooting
+Sometimes users who should be able to request items can't.
+Below are some of the things that could cause the problem and ways to fix it.
+
+### Borrower Status vs User Permissions
 GetIt leverages the user's borrower status to determine available pickup locations for a request,
 but it doesn't use it to determine whether the user is authorized to request the item.
 Instead, it uses the actual local permissions for the user. In Aleph, the user's borrower
 status and actual permissions are out of sync.  If you're seeing unexpected _request-abilities_, 
 this could be your culprit.
 
-## Permission Caching
+### Permission Caching
 The other culprit could be caching.
 For performance reasons, a user's Aleph permissions are cached for a week before being refreshed from Aleph.
 If you need the permissions updated _stat_, see below.
