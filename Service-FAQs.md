@@ -36,6 +36,6 @@ The "More Info" button _will_ show up and will take users to our general "Aleph 
 Some patrons' login information is also in Aleph, so those patrons won't be able to log in, but we address that at
 [the point of login](https://github.com/NYULibraries/pds-custom/blob/master/CHANGELOG.md#2013-10-25).
 
-## A patron has the correct borrower status in Aleph, but isn't given a request button. [What's going on?](http://www.youtube.com/watch?v=jzPA-FrVu3I)
+## A patron has the correct borrower status in Aleph, but isn't given a request button. What's going on?
 [[Holding requests]] are complicated. There are a few things related to the [user's Aleph permissions](User-Aleph-Permissions)
 that could be causing the issue. Please get in touch with web services.  We can help figure it out.
