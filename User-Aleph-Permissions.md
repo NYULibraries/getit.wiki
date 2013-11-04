@@ -14,11 +14,11 @@ Below are some of the things that could cause the problem and ways to fix it.
 GetIt leverages the user's borrower status to determine available pickup locations for a request,
 but it doesn't use it to determine whether the user is authorized to request the item.
 Instead, it uses the actual local permissions for the user. In Aleph, the user's borrower
-status and actual permissions are out of sync.  If you're seeing unexpected _request-abilities_, 
-this could be your culprit.
+status permission and actual permissions can be out of sync.
+If you're seeing unexpected _request-abilities_, this could be your culprit.
 
 ### Permission Caching
-The other culprit could be caching.
+Another culprit could be caching.
 For performance reasons, a user's Aleph permissions are cached for a week before being refreshed from Aleph.
 If you need the permissions updated _stat_, see below.
 
