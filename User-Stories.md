@@ -30,4 +30,7 @@ They are semantically the same, but some authors may prefer one or the other
   continue my research without a trip to Bobst. 
 
 ## The Stories
-Coming soon...
+
+As a PhD student, I'd like to know all my "GetIt" options for things I need to write my dissertation.  I'm happy to get some articles electronically, but I like books and dissertations and conference proceedings in print so I can refer to section and flip back and forth easily. At a quick glance, I'd like to see all my options for accessing the items I'm looking for-physical and virtual.
+
+I'm an undergraduate, I want to send call numbers and citations to my phone, or to email, so when I come to the library for class I can grab the items by referring to my phone for information via text or email. 
