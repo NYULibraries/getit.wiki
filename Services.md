@@ -155,12 +155,12 @@ In Umlaut, service types are displayed in
 The order we have defined for our service type sections in GetIt is:
 
 - main section
-  - fulltext
   - search inside
-  - excerpts
-  - audio
+  - fulltext
   - holding
   - document delivery (ILL)
+  - audio
+  - excerpts
   - table of contents
   - abstract
 
