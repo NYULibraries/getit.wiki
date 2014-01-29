@@ -36,3 +36,10 @@ They are semantically the same, but some authors may prefer one or the other
 -As a faculty member, I like to first do a quick search inside a book I'm considering looking at more closely as I may put on reserve for my students. If the material is relevant, I'd like to have both e and print options visible to me at a glance so I can decide in which format I'd like reserve items to be provided. 
 
 -I'm an undergraduate, I want to send call numbers and citations to my phone, or to email, so when I come to the library for class I can grab the items by referring to my phone for information via text or email. 
+
+- I'm an NYU student, I've searched for a book in BobCat but it's checked out. I need it for my class this week. I'd like to easily request this book and know how long it will take it to arrive. 
+
+- I'm an NYU faculty member, I'm searching for a book on my phone but it's not available in BobCat. I want to request it without having to retype my search. And I need it delivered to the IFA.
+
+- I'm an NYU PhD, the library only has one copy of the book I need and it's checked out. The person who has it is in my department. I don't want to recall it from him. 
+
