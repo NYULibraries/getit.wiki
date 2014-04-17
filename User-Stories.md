@@ -41,5 +41,9 @@ They are semantically the same, but some authors may prefer one or the other
 
 - I'm an NYU faculty member, I'm searching for a book on my phone but it's not available in BobCat. I want to request it without having to retype my search. And I need it delivered to the IFA.
 
-- I'm an NYU PhD, the library only has one copy of the book I need and it's checked out. The person who has it is in my department. I don't want to recall it from him. 
+- I'm an NYU PhD, the library only has one copy of the book I need and it's checked out. The person who has it is in my department. I don't want to recall it from him. `
+
+- I'm an NYU user, the book I need is on reserve. I would like to request a copy that I can borrow for longer. 
+
+- I'm an NYU user, the book I need is not available. I would like to get this book as quickly as possible.
 
