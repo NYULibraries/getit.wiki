@@ -20,7 +20,7 @@ We've customized [the StackMap API Javascript](https://github.com/NYULibraries/g
 
 ## Writing Tests
 
-When adding new libraries and collections to the StackMap configuration it is important to keep the stackmap feature story up to date so we know we are correctly displaying the button when it should be displayed. See [[Writing Cucumber Tests]] for GetIt for more information.
+When adding new libraries and collections to the StackMap configuration it is important to keep the stackmap feature story up to date so we know we are correctly displaying the button when it should be displayed. See [[Writing Cucumber Tests for GetIt]] for more information.
 
 ## Documentation
 
