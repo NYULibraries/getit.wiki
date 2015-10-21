@@ -52,6 +52,12 @@ VCR.cucumber_tags do |t|
 end
 ```
 
+This will default to running once so if you are using this tag on multiple cukes you should temporarily configure vcr to record all the new episodes and then remove the configurations after:
+
+```ruby
+t.tag '@user/the_catcher_in_the_rye', allow_playback_repeats: true, record: :new_episodes
+```
+
 ## Write your scenario with the VCR tag
 
 ```
