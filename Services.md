@@ -9,7 +9,7 @@ We display services on the principle that we want to give the user all of their 
 All requests get the [default services](Services#default-services).
 Which additional services are in play for a given request depends on a combination of IP, user status (if logged in) and URL.
 
-For an example lets take an NYU Health Sciences student. 
+For an example lets take an NYU Health Sciences student.
 If the student hasn't logged in, but is at the Health Science Library
 (and hence, in the HSL IP range), the services in play are
 
@@ -22,7 +22,7 @@ but if the same Health Sciences student is at the Bobst Library (NYU IPs) and lo
   - [NYU services](Services#nyu-including-nyu-abu-dhabi-only-services) (from the IP) and
   - [default services](Services#default-services)
 
-Finally, if the student was off campus, not logged in, and routed to GetIt from the HSL BobCat skin (with an HSL URL), 
+Finally, if the student was off campus, not logged in, and routed to GetIt from the HSL BobCat skin (with an HSL URL),
 the services in play would be
 
   - [HSL services](Services#nyu-health-sciences-libraries-only-services) (from URL) and
@@ -56,8 +56,8 @@ and several services to display [after the page renders](/NYULibraries/getit/blo
     includes full text links, cover images, highlighted links, search inside and excerpts
   - [Web of Knowledge Citations](/team-umlaut/umlaut/blob/master/app/service_adaptors/isi.rb):
     includes citations from Web fo Knowledge
-  - [Journal Citation Reports](/team-umlaut/umlaut/blob/master/app/service_adaptors/jcr.rb):
-    includes highlighted link to impact report for journal title
+  - ~~[Journal Citation Reports](/team-umlaut/umlaut/blob/master/app/service_adaptors/jcr.rb):
+    includes highlighted link to impact report for journal title~~ Disabled because NYU no longer subscribes (11/2015)
   - [Email Exporting](/team-umlaut/umlaut/blob/master/app/service_adaptors/email_export.rb):
     includes a link to send the citation to email
   - [Txt Holding Exporting](/team-umlaut/umlaut/blob/master/app/service_adaptors/txt_holding_export.rb):
