@@ -104,6 +104,7 @@ The services that display after the page loads are:
     includes a highlighted_link to the Ulrich's periodical directory
   - [Scopus Citations](/team-umlaut/umlaut/blob/master/app/service_adaptors/scopus.rb):
     includes citation links, "similar articles" links, "more by these authors" links and abstracts from scopus.
+  - [E-ZBorrow](/team-umlaut/umlaut_borrow_direct): determines E-ZBorrow availability and presents in-page option to request.
 
 ### Cooper Union Only Services
 We have configured some [services only for CU](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L396).
@@ -134,6 +135,7 @@ The services that display after the page loads are:
     includes a highlighted_link to the Ulrich's periodical directory
   - [New School's bX](/team-umlaut/umlaut/blob/master/app/service_adaptors/bx.rb):
     includes links to "similar" articles as determined by bX.
+  - [E-ZBorrow](/team-umlaut/umlaut_borrow_direct): determines E-ZBorrow availability and presents in-page option to request.
 
 ### NYU Health Sciences Libraries Only Services
 We have configured some [services only for HSL](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L508).
