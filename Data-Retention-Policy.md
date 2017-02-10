@@ -6,6 +6,8 @@ This doesn't affect any user's access and only serves the purpose of keeping the
 
 If a user hasn't accessed Libraries for over a year but is still an active member of the community, they will be recreated in the database when they next login.
 
+[![Build Status](http://jenkins.library.nyu.edu/buildStatus/icon?job=GetIt Cleanup Users Cron)](http://jenkins.library.nyu.edu:8080/view/GetIt/job/GetIt%20Cleanup%20Users%20Cron/)
+
 ## Permalinks
 
 Permalinks are never deleted.
