@@ -9,23 +9,23 @@ We display services on the principle that we want to give the user all of their 
 All requests get the [default services](Services#default-services).
 Which additional services are in play for a given request depends on a combination of IP, user status (if logged in) and URL.
 
-For an example lets take an NYU Health Sciences student.
-If the student hasn't logged in, but is at the Health Science Library
-(and hence, in the HSL IP range), the services in play are
+For an example lets take a New School student.
+If the student hasn't logged in, but is at the New School Library
+(and hence, in the NS IP range), the services in play are
 
-  - [HSL services](Services#nyu-health-sciences-libraries-only-services) (from IP) and
+  - [NS services](Services#new-school-only-services) (from IP) and
   - [default services](Services#default-services)
 
-but if the same Health Sciences student is at the Bobst Library (NYU IPs) and logs in, the services in play would be
+but if the same New School student is at the Bobst Library (NYU IPs) and logs in, the services in play would be
 
-  - [HSL services](Services#nyu-health-sciences-libraries-only-services) (from user status),
+  - [NS services](Services#new-school-only-services) (from user status),
   - [NYU services](Services#nyu-including-nyu-abu-dhabi-only-services) (from the IP) and
   - [default services](Services#default-services)
 
-Finally, if the student was off campus, not logged in, and routed to GetIt from the HSL BobCat skin (with an HSL URL),
+Finally, if the student was off campus, not logged in, and routed to GetIt from the NS BobCat skin (with an NS URL),
 the services in play would be
 
-  - [HSL services](Services#nyu-health-sciences-libraries-only-services) (from URL) and
+  - [NS services](Services#new-school-only-services) (from URL) and
   - [default services](Services#default-services)
 
 
@@ -136,14 +136,6 @@ The services that display after the page loads are:
   - [New School's bX](/team-umlaut/umlaut/blob/master/app/service_adaptors/bx.rb):
     includes links to "similar" articles as determined by bX.
   - [E-ZBorrow](/team-umlaut/umlaut_borrow_direct): determines E-ZBorrow availability and presents in-page option to request.
-
-### NYU Health Sciences Libraries Only Services
-We have configured some [services only for HSL](/NYULibraries/getit/blob/master/config/umlaut_services.yml#L508).
-The services that are run before the page loads are:
-
-  - [NYU Health Sciences Libraries's SFX](/team-umlaut/umlaut/blob/master/app/service_adaptors/sfx.rb)
-    the first service to run and includes full text links, highlighted links for DOI,
-    abstracts and tables of contents
 
 ## Service Types
 Service types are broad categories of services, including fulltext, local holdings, document delivery and help.
